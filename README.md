@@ -144,8 +144,8 @@ Execution Order
 Run the scripts in the following order:
 
 generate_balanced_instrument_mixtures.py
-validate_balanced_instrument_dataset.py
-train_and_evaluate_svm_decision_tree_unseen_piece.py
+test.py
+training.py
 
 The first script generates the dataset, the second checks its integrity, and the third extracts audio features, trains the classifiers, and evaluates their performance.
 
